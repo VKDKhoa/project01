@@ -1,0 +1,1 @@
+figma link: https://www.figma.com/design/QHYMnQWWQ9juZ89WE5dnoP/Full-E-Commerce-Website-UI-UX-Design--Community-?node-id=1-3&p=f&t=VcKeCtTAHjlbpueI-0
